@@ -1,1 +1,1 @@
-# Stack-Queues
+Stack and queue problems 
